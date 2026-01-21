@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e4e6eb;
+        }
+
+        .header {
+            background-color: #1877f2;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            margin: 10px;
+        }
+
+        .column {
+            background-color: white;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px gray;
+        }
+
+        .left {
+            width: 25%;
+            text-align: center;
+        }
+
+        .left img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .center {
+            width: 50%;
+        }
+
+        .post {
+            background-color: #f0f2f5;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-left: 5px solid #1877f2;
+        }
+
+        .right {
+            width: 25%;
+        }
+
+        .friend {
+            padding: 8px;
+            margin-bottom: 8px;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        h3 {
+            color: #1877f2;
+            font-size: 18px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        Student  Dashboard
+    </div>
+
+    <div class="container">
+
+        <div class="column left">
+            <img src="https://via.placeholder.com/120">
+
+            <h3 id="studentName">Parmar</h3>
+            <p id="studentStatus">Status: Student</p>
+
+            <p><b>Course:</b> BCA</p>
+            <p><b>Semester:</b> 4</p>
+
+            <button onclick="updateName()">Update Name</button>
+            <button onclick="updateStatus()">Update Status</button>
+        </div>
+
+        <div class="column center">
+            <h3>Posts</h3>
+
+            <div class="post">
+                Welcome to the student dashboard.
+            </div>
+
+            <div class="post">
+                Web Technology practical submission this week.
+            </div>
+        </div>
+
+        <div class="column right">
+            <h3>Friends</h3>
+
+            <div class="friend">Rahul</div>
+            <div class="friend">Amit</div>
+            <div class="friend">Neha</div>
+        </div>
+
+    </div>
+
+    <script>
+        function updateName() {
+            var name = prompt("Enter new name:");
+            if (name != null && name != "") {
+                document.getElementById("studentName").innerText = name;
+            }
+        }
+
+        function updateStatus() {
+            var status = prompt("Enter new status:");
+            if (status != null && status != "") {
+                document.getElementById("studentStatus").innerText = "Status: " + status;
+            }
+        }
+    </script>
+
+</body>
+</html>
